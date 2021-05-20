@@ -36,22 +36,29 @@ ssh -i ~/.ssh/id_rsa ubuntu@cpac-cluster.radiome-lab.org
 ```
 The terminal will promote that one has logged into the cluster. 
 ## AWS C-PAC cluster operations
-To restart C-PAC:
+To restart C-PAC
 ```shell
 sudo systemctl restart cpac-api.service
 ```
-To check the current C-PAC SLURM jobs:
+To check the current C-PAC SLURM jobs
 ```shell
 squeue
 ```
-To kill a SLURM job:
+To kill a SLURM job
 ```shell
 scancel <id-from-squeue>
 ```
-To check the real-time C-PAC logs:
+To check the real-time C-PAC logs
 ```shell
 journalctl -u cpac-api.service -f
 ```
+To update the code in the cluster from git
+```shell
+cd ~/cpac
+git pull
+git checkout feature/progress-tracking
+```
+
 # Local C-PAC cluster configuration
 
 
