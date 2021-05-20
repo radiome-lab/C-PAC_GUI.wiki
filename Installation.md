@@ -1,9 +1,10 @@
-# C-PAC_GUI install preparation
+# C-PAC_GUI installation
+## C-PAC_GUI install preparation
 Before making a git-pull of C-PAC_GUI, please make sure that you've installed the following service/framework (newest version) on your local machine:
 * A Unix system to build C-PAC_GUI
 * [Yarn](https://classic.yarnpkg.com/en/docs/install/#debian-stable)
 
-# Clone C-PAC_GUI
+##Clone C-PAC_GUI
 Run 
 ```shell
 git pull https://github.com/radiome-lab/C-PAC_GUI.git
@@ -11,8 +12,7 @@ git checkout feature/progress-tracking
 ```
 to clone and checkout the dev branch. 
 
-
-# Install C-PAC_GUI with `yarn`
+## Install C-PAC_GUI with `yarn`
 ```shell
 cd C-PAC_GUI/
 yarn
@@ -20,5 +20,17 @@ yarn run link
 yarn run dev:browser
 ```
 The last command will run C-PAC_GUI at `localhost:1212`. You may apply this address in a browser (chrome/edge is recommended).
+
+# AWS C-PAC cluster configuration
+As mentioned before, C-PAC tasks are running in clusters. We have 1 available AWS server that is running C-PAC. 
+## AWS C-PAC cluster connection
+Before connecting to the AWS cluster, please make sure that the administrator has added your public RSA key. Assume that your local private RSA key's location is `~/.ssh/id_rsa`.
+```shell
+ssh -NfL 2333:localhost:3333 -i ~/.ssh/id_rsa ubuntu@cpac-cluster.radiome-lab.org
+```
+This command will bind the local port `2333` and the AWS port `3333` (the AWS C-PAC is running at `3333`). The connection has been established. You may find a more detailed explanation at [here](https://explainshell.com/explain?cmd=ssh+-NfL). 
+
+# Local C-PAC cluster configuration
+
 
 
