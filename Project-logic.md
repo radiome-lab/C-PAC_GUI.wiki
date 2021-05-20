@@ -7,7 +7,13 @@ C-PAC_GUI can be divided into 4 major components.
 * executions
 
 ## Schedulers
+
 ## Datasets
+It comes to the case to specify the MRI scans being pre-processed in a C-PAC execution. This specified scan data is called `dataConfig`.
+
+`DataConfig` is a list of local file paths or URLs to anatomical and functional MRI scans, with additional information listed as necessary. Intuitively speaking, `dataConfig` is not a list of fMRI scans, but a list of paths to these fMRI scans. 
+
+
 ## Pipelines
 ## Executions
 
