@@ -6,4 +6,6 @@ In order to analyze fMRI scans more efficiently, These scan data need to be pre-
 C-PAC (the Configurable Pipeline for the Analysis of Connectomes) is a software package for fMRI data preprocessing. It is designed to pre-process fMRI scan data with various configurable preprocess options. 
 
 # What's C-PAC_GUI doing?
+
+![](https://github.com/YiranCdr/utdiss2-05/blob/main/imgs/c-pac.pdf)
 # Tech stack of C-PAC_GUI
