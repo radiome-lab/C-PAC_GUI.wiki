@@ -28,8 +28,30 @@ Before connecting to the AWS cluster, please make sure that the administrator ha
 ```shell
 ssh -NfL 2333:localhost:3333 -i ~/.ssh/id_rsa ubuntu@cpac-cluster.radiome-lab.org
 ```
-This command will bind the local port `2333` and the AWS port `3333` (the AWS C-PAC is running at `3333`). The connection has been established. You may find a more detailed explanation at [here](https://explainshell.com/explain?cmd=ssh+-NfL). 
+This command will bind the local port `2333` with the AWS port `3333` (the AWS C-PAC is running at `3333`). The connection has been established. You may find a more detailed explanation at [here](https://explainshell.com/explain?cmd=ssh+-NfL). 
 
+To log in to the AWS cluster, apply the following command:
+```shell
+ssh -i ~/.ssh/id_rsa ubuntu@cpac-cluster.radiome-lab.org
+```
+The terminal will promote that one has logged into the cluster. 
+## AWS C-PAC cluster operations
+To restart C-PAC:
+```shell
+sudo systemctl restart cpac-api.service
+```
+To check the current C-PAC SLURM jobs:
+```shell
+squeue
+```
+To kill a SLURM job:
+```shell
+scancel <id-from-squeue>
+```
+To check the real-time C-PAC logs:
+```shell
+journalctl -u cpac-api.service -f
+```
 # Local C-PAC cluster configuration
 
 
