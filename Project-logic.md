@@ -1,1 +1,1 @@
-*
+Note: if you're unfamiliar with the terminology mentioned on this page, checking out [React conceptual pages](https://github.com/radiome-lab/C-PAC_GUI/wiki/React-conceptual-pages) may be a good choice. 
