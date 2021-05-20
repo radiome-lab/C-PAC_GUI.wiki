@@ -7,5 +7,9 @@ C-PAC (the Configurable Pipeline for the Analysis of Connectomes) is a software 
 
 # What's C-PAC_GUI doing?
 
-![](https://github.com/YiranCdr/utdiss2-05/blob/main/imgs/c-pac.pdf)
+<object data="http://yoursite.com/the.pdf" type="application/pdf" width="700px" height="700px">
+    <embed src="http://yoursite.com/the.pdf">
+        <p>This browser does not support PDFs. Please download the PDF to view it: <a href="http://yoursite.com/the.pdf">Download PDF</a>.</p>
+    </embed>
+</object>
 # Tech stack of C-PAC_GUI
