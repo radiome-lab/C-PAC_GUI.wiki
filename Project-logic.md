@@ -13,7 +13,7 @@ It comes to the case to specify the MRI scans being pre-processed in a C-PAC exe
 
 `DataConfig` is a list of local file paths or URLs to anatomical and functional MRI scans, with additional necessary information listed. Intuitively speaking, `dataConfig` is not a list of fMRI scans, but a list of paths to these fMRI scans. `DataConfig` is organized in a YAML file, for example
 ```xml
-- anat: s3://fcp-indi/data/Projects/ABIDE/RawDataBIDS/CMU_a/sub -0050646/anat/sub-0050646_T1w.nii.gz
+- anat: s3://fcp-indi/data/Projects/ABIDE/RawDataBIDS/CMU_a/sub-0050646/anat/sub-0050646_T1w.nii.gz
   func: 
     rest_run -1:
       scan: s3://fcp-indi/data/Projects/ABIDE/RawDataBIDS/CMU_a/sub-0050646/func/sub-0050646_task-rest_run-1_bold.nii.gz 
