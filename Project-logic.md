@@ -19,9 +19,14 @@ It comes to the case to specify the MRI scans being pre-processed in a C-PAC exe
       scan: s3://fcp-indi/data/Projects/ABIDE/RawDataBIDS/CMU_a/sub-0050646/func/sub-0050646_task-rest_run-1_bold.nii.gz 
       scan_parameters: s3://fcp-indi/data/Projects/ABIDE/RawDataBIDS/CMU_a/task-rest_bold.json 
   site: CMU_a
-  subject_id: '0050646' unique_id: ses-1
+  subject_id: '0050646' 
+  unique_id: ses-1
 ```
-
+When submitting a C-PAC execution, the dashboard will send this `dataConfig` to the selected scheduler.
+There're several options to generate `dataConfig`. 
+* Build from BIDS. Neuroimage data can be stored in a file structure called [BIDS](https://bids.neuroimaging.io/), a popular file structure solution among neuroimage research institutes and individuals. However, the data format that C-PAC can accept is `dataConfig`. As a result, C-PAC has a functionality that converts BIDS into `dataConfig`.
+* Parse uploaded `dataConfig` YAML file. 
+* Fetch a `dataConfig` YAML file from a url. 
 
 ## Pipelines
 ## Executions
