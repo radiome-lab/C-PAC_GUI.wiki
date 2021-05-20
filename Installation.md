@@ -80,7 +80,7 @@ cd cpac
 ```shell
 pip3 install -r requirements.txt
 ```
-4. Install the local docker images
+4. Install the local docker images. The `dos2unix` command is needed if `sh tools/build-test-image.sh` reports a format bug. 
 ```shell
 (optional) dos2unix tools/build-test-image.sh
 sh tools/build-test-image.sh
