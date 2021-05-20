@@ -67,30 +67,30 @@ Please install the following services with the newest version on your local Unix
 * Docker
 
 ## Preparation
-To clone and checkout the dev branch
+1. Clone and checkout the dev branch
 ```shell
 git pull https://github.com/radiome-lab/cpac.git
 git checkout feature/progress-tracking
 ```
-First, enter the `cpac` folder
+2. First, enter the `cpac` folder
 ```shell
 cd cpac
 ```
-1. To install Python3 dependencies
+3. Install Python3 dependencies
 ```shell
 pip3 install -r requirements.txt
 ```
-2. To install the local docker images
+4. Install the local docker images
 ```shell
 (optional) dos2unix tools/build-test-image.sh
 sh tools/build-test-image.sh
 ```
 ## Run local C-PAC service
-1. To start the docker service
+1. Start the docker service
 ```shell
 sudo service docker start
 ``` 
-2. To run C-PAC locally
+2. Run C-PAC locally
 ```shell
 cd src
 python3 -m cpac.api -v scheduler --backend docker --docker-image fcpindi/c-pac:docker-test --address 0.0.0.0:3333
