@@ -1,10 +1,10 @@
 # C-PAC_GUI install preparation
 Before making a git-pull of C-PAC_GUI, please make sure that you've installed the following service/framework (newest version) on your local machine:
 * A Unix system to build C-PAC_GUI
-* [Yarn](https://classic.yarnpkg.com/en/docs/install/#debian-stable).
+* [Yarn](https://classic.yarnpkg.com/en/docs/install/#debian-stable)
 
 # Clone C-PAC_GUI
-Then, run `git pull https://github.com/radiome-lab/C-PAC_GUI.git` and check out branch `git checkout feature/progress-tracking`. 
+Then, run `git pull https://github.com/radiome-lab/C-PAC_GUI.git` and check out the dev branch `git checkout feature/progress-tracking`. 
 
 # Install C-PAC_GUI with `yarn`
 ```shell
