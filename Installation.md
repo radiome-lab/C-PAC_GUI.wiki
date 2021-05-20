@@ -4,7 +4,11 @@ Before making a git-pull of C-PAC_GUI, please make sure that you've installed th
 * [Yarn](https://classic.yarnpkg.com/en/docs/install/#debian-stable)
 
 # Clone C-PAC_GUI
-Run `git pull https://github.com/radiome-lab/C-PAC_GUI.git` and check out the dev branch `git checkout feature/progress-tracking`. 
+Run ```shell
+git pull https://github.com/radiome-lab/C-PAC_GUI.git
+git checkout feature/progress-tracking
+```
+to clone and checkout the dev branch. 
 
 # Install C-PAC_GUI with `yarn`
 ```shell
