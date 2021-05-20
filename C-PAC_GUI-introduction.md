@@ -8,6 +8,6 @@ C-PAC (the Configurable Pipeline for the Analysis of Connectomes) is a software 
 # What's C-PAC_GUI doing?
 ![](https://github.com/YiranCdr/utdiss2-05/blob/main/imgs/c-pac.jpg) _The C-PAC project structure: C-PAC dashboard and C-PAC clusters (TACC and AWS clusters, in this case). The above image comes from Yiran Su and belongs to the public domain._ 
 
-
+C-PAC tasks are executed on huge calculation clusters. The C-PAC_GUI (dashboard) is designed to communicate with C-PAC clusters, by configuring C-PAC running parameters and submitting the execution instructions to these clusters, as well as presenting the clusters’ processing results.
 
 # Tech stack of C-PAC_GUI
