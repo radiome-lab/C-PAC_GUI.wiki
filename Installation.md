@@ -60,6 +60,11 @@ git checkout feature/progress-tracking
 ```
 
 # Local C-PAC cluster configuration
+For local debugging, another option is to run C-PAC locally (instead of on the AWS C-PAC cluster - it's slow!). Note that the local C-PAC is not running real-time C-PAC algorithms - it's actually mocking some crucial C-PAC real-time behaviors. 
+
+Please install the following services with the newest version on your local Unix system:
+* Python3
+* Docker
 
 
 
