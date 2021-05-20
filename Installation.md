@@ -4,7 +4,7 @@ Before making a git-pull of C-PAC_GUI, please make sure that you've installed th
 * A Unix system to build C-PAC_GUI
 * [Yarn](https://classic.yarnpkg.com/en/docs/install/#debian-stable)
 
-##Clone C-PAC_GUI
+## Clone C-PAC_GUI
 Run 
 ```shell
 git pull https://github.com/radiome-lab/C-PAC_GUI.git
@@ -28,7 +28,7 @@ Before connecting to the AWS cluster, please make sure that the administrator ha
 ```shell
 ssh -NfL 2333:localhost:3333 -i ~/.ssh/id_rsa ubuntu@cpac-cluster.radiome-lab.org
 ```
-This command will bind the local port `2333` with the AWS port `3333` (the AWS C-PAC is running at `3333`). The connection has been established. You may find a more detailed explanation at [here](https://explainshell.com/explain?cmd=ssh+-NfL). 
+This command will bind the local port `2333` with the AWS port `3333` (the AWS C-PAC is running at `3333`). The connection has been established, and the C-PAC service can be accessed at `localhost:2333`. You may find a more detailed explanation for `-NfL` at [here](https://explainshell.com/explain?cmd=ssh+-NfL). 
 
 To log in to the AWS cluster, apply the following command:
 ```shell
@@ -95,7 +95,7 @@ sudo service docker start
 cd src
 python3 -m cpac.api -v scheduler --backend docker --docker-image fcpindi/c-pac:docker-test --address 0.0.0.0:3333
 ```
-
+Now, C-PAC is running at `localhost:3333`.
 
 
 
