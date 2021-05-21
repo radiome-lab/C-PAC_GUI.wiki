@@ -7,7 +7,7 @@ Before making a git-pull of C-PAC_GUI, please make sure that you've installed th
 ## Clone C-PAC_GUI
 Run 
 ```shell
-git pull https://github.com/radiome-lab/C-PAC_GUI.git
+git clone https://github.com/radiome-lab/C-PAC_GUI.git
 git checkout feature/progress-tracking
 ```
 to clone and checkout the dev branch. 
