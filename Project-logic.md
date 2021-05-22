@@ -17,7 +17,7 @@ Scheduler is one of the most important concepts in C-PAC. As shown in the above 
 The dashboard accesses schedulers by communicating with the tornado web APIs. Since the dashboard is built locally, scheduler information needs to be added to the dashboard manually. Currently, adding a scheduler requires a name, an address (`localhost` for all current cases), a port number, and a string called `authKey` provided by the C-PAC clusters. 
 
 
-![](https://github.com/radiome-lab/C-PAC_GUI/blob/feature/progress-tracking/wikiImage/scheduler0.jpg) _Adding a new scheduler._
+![](https://github.com/radiome-lab/C-PAC_GUI/blob/feature/progress-tracking/wikiImage/scheduler0.jpg) 
 
 
 ## Datasets
