@@ -6,6 +6,8 @@
 * Real-time node log file (and crashes?) is currently missing. 
 * C-PAC cluster is not able to build `dataConfig` from BIDS directory, while the local backend is able to build from BIDS. 
 # Performance issues
-* The whole page got frozen for several seconds or even minutes (rare) after an execution receives the finishing information from all subjects.  
+* The whole page got frozen for several seconds or even minutes (rare) after an execution receives the finishing information from all subjects. This happens during executions with a large number of subjects (100 or more). 
+* In some cases, when running the AWS cluster for a C-PAC execution, the progress of running a local execution at the same time may got stuck.  
 
 # Usability issues
+Further discussion with the usability team is required. 
