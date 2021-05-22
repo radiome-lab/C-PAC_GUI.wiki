@@ -51,4 +51,4 @@ The "workflow" is called ”pipeline”. Defining a pipeline requires the user t
 The execution stage will bring together all the previous configurations: specifying execution pipeline and `dataConfig`, as well as selecting an available scheduler to run a C-PAC pre-processing execution. To improve user experience, execution status should be presented in the dashboard as well.
 
 # C-PAC backend simple explain
-A tornado web API set is applied in the C-PAC cluster for dashboard-cluster communication. HTTP and WebSocket are both used. A debouncer strategy is applied in the WebSocket to relief the pressure for the backend to send node-log information. 
+A tornado web API set is applied in the C-PAC cluster for dashboard-cluster communication. HTTP and WebSocket are both used. A debouncer strategy is applied in the WebSocket to relieve the pressure for the backend to send node-log information. An `authKey` is also presented every time the service restarted. 
