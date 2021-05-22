@@ -8,6 +8,10 @@ C-PAC_GUI can be divided into 4 major components.
 
 ## Schedulers
 
+![](https://github.com/YiranCdr/utdiss2-05/blob/main/imgs/c-pac.jpg) _The C-PAC project structure: C-PAC dashboard and C-PAC clusters (TACC and AWS clusters, in this case). The above image comes from Yiran Su and belongs to the public domain._ 
+
+Scheduler is one of the most important concepts in C-PAC. As shown in the above figure, C-PAC schedulers receive preprocessing instructions from the web backend API and schedule the preprocess of C-PAC containers.
+
 ## Datasets
 It comes to the case to specify the MRI scans being pre-processed in a C-PAC execution. This specified scan data is called `dataConfig`.
 
