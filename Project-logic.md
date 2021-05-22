@@ -6,7 +6,7 @@ C-PAC_GUI can be divided into 4 major components.
 * pipelines
 * executions
 
-In most cases, for each component (except for `pipelines`), React-Redux is used to control their behaviors. One may find Redux `actions` under the `app/actions` folder, find Redux reducers under the `app/reducers` folder, and Redux-Saga effects under the `app/sagas` folder. With the help of Redux-Saga, one may consecutively dispatch a series of actions (like an "action chain"). Understanding such chains for different operations is the key to understand the logic of C-PAC_GUI. 
+In most cases, for each component (except for `pipelines`), React-Redux and Redux-Saga are used to control their behaviors. One may find Redux `actions` under the `app/actions` folder, find Redux reducers under the `app/reducers` folder, and Redux-Saga effects under the `app/sagas` folder. With the help of Redux-Saga, one may consecutively dispatch a series of actions (like an "action chain"). Understanding such chains for different operations is the key to understand the logic of C-PAC_GUI. 
 
 ## Schedulers
 
