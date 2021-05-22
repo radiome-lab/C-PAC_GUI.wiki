@@ -21,6 +21,8 @@ yarn run dev:browser
 ```
 The last command will run C-PAC_GUI at `localhost:1212`. You may apply this address in a browser (chrome/edge is recommended).
 
+The last step is to configure the IndexedDB storage quota. In chrome/edge, use F12 to enter dev mode. select `Application` -> `storage`, check `simulate custom storage quota`, and set to at least 2048 MB. 
+
 # AWS C-PAC cluster configuration
 As mentioned before, C-PAC tasks are running in clusters. We have 1 available AWS server that is running C-PAC. 
 ## AWS C-PAC cluster connection
