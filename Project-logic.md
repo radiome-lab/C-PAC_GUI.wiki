@@ -37,6 +37,9 @@ There're several options to generate `dataConfig`.
 * Fetch a `dataConfig` YAML file from a url. 
 
 ## Pipelines
+
+Defining what kind of workflow (MRI scans pre-processing steps) will be included in a single C-PAC execution is necessary. This workflow information will be sent to a selected scheduler once a C-PAC execution is submitted to that scheduler by the dashboard. The ”workflow” is called ”pipeline”. Defining a pipeline requires the user to configure a large amount of pre-processing options. By configuring a pipeline, the user can decide what kind of pre-process will happen in the C-PAC clusters. Meanwhile, Features like importing and saving a pipeline are convenient for pipeline re-use.
+
 ## Executions
 
 # C-PAC backend simple explain
