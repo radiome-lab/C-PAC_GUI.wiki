@@ -14,7 +14,9 @@ Scheduler is one of the most important concepts in C-PAC. As shown in the above 
 
 The dashboard accesses schedulers by communicating with the tornado web APIs. Since the dashboard is built locally, scheduler information needs to be added to the dashboard manually. Currently, adding a scheduler requires a name, an address (`localhost` for all current cases), a port number, and an authKey provided by the C-PAC clusters. 
 
+<!---
 ![](https://github.com/YiranCdr/utdiss2-05/blob/main/imgs/scheduler0.jpg) _Adding a new scheduler._
+-->
 
 ## Datasets
 It comes to the case to specify the MRI scans being pre-processed in a C-PAC execution. This specified scan data is called `dataConfig`.
