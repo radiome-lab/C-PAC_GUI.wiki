@@ -47,3 +47,4 @@ The "workflow" is called ”pipeline”. Defining a pipeline requires the user t
 The execution stage will bring together all the previous configurations: specifying execution pipeline and `dataConfig`, as well as selecting an available scheduler to run a C-PAC pre-processing execution. To improve user experience, execution status should be presented in the dashboard as well.
 
 # C-PAC backend simple explain
+A tornado web API set is applied in the C-PAC cluster for dashboard-cluster communication. 
