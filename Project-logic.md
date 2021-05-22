@@ -6,6 +6,8 @@ C-PAC_GUI can be divided into 4 major components.
 * pipelines
 * executions
 
+In most cases, for each component (except for `pipelines`), React-Redux is used to control their behaviors. One may find Redux `actions` under the `app/actions` folder, find Redux reducers under the `app/reducers` folder, and Redux-Saga effects under the `app/sagas` folder. With the help of Redux-Saga, one may consecutively dispatch a series of actions (like an "action chain"). Understanding such chains for different operations is the key to understand the logic of C-PAC_GUI. 
+
 ## Schedulers
 
 ![](https://github.com/YiranCdr/utdiss2-05/blob/main/imgs/c-pac.jpg) _The C-PAC project structure: C-PAC dashboard and C-PAC clusters (TACC and AWS clusters, in this case). The above image comes from Yiran Su and belongs to the public domain._ 
