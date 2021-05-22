@@ -14,7 +14,7 @@ In most cases, for each component (except for `pipelines`), React-Redux and Redu
 
 Scheduler is one of the most important concepts in C-PAC. As shown in the above figure, C-PAC schedulers receive preprocessing instructions from the web backend API and schedule the preprocess of C-PAC containers.
 
-The dashboard accesses schedulers by communicating with the tornado web APIs. Since the dashboard is built locally, scheduler information needs to be added to the dashboard manually. Currently, adding a scheduler requires a name, an address (`localhost` for all current cases), a port number, and an authKey provided by the C-PAC clusters. 
+The dashboard accesses schedulers by communicating with the tornado web APIs. Since the dashboard is built locally, scheduler information needs to be added to the dashboard manually. Currently, adding a scheduler requires a name, an address (`localhost` for all current cases), a port number, and a string called `authKey` provided by the C-PAC clusters. 
 
 <!---
 ![](https://github.com/YiranCdr/utdiss2-05/blob/main/imgs/scheduler0.jpg) _Adding a new scheduler._
