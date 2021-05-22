@@ -23,7 +23,7 @@ The last command will run C-PAC_GUI at `localhost:1212`. You may apply this addr
 
 The last step is to configure the IndexedDB storage quota. In chrome/edge, use F12 to enter dev mode. select `Application` -> `storage`, check `simulate custom storage quota`, and set to at least 2048 MB. 
 
-![Set browser storage quota for IndexedDB. ](https://github.com/YiranCdr/utdiss2-05/blob/main/imgs/storage.jpg)
+![Set browser storage quota for IndexedDB. ](https://github.com/radiome-lab/C-PAC_GUI/blob/feature/progress-tracking/wikiImage/storage.jpg)
 
 Another suggestion is to keep your computer awake during C-PAC is running. 
 
