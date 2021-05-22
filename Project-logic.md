@@ -10,7 +10,7 @@ In most cases, for each component (except for `pipelines`), React-Redux and Redu
 
 ## Schedulers
 
-![](https://github.com/YiranCdr/utdiss2-05/blob/main/imgs/c-pac.jpg) _The C-PAC project structure: C-PAC dashboard and C-PAC clusters (TACC and AWS clusters, in this case). The above image comes from Yiran Su and belongs to the public domain._ 
+![](https://github.com/radiome-lab/C-PAC_GUI/blob/feature/progress-tracking/wikiImage/c-pac.jpg) _The C-PAC project structure: C-PAC dashboard and C-PAC clusters (TACC and AWS clusters, in this case). The above image comes from Yiran Su and belongs to the public domain._ 
 
 Scheduler is one of the most important concepts in C-PAC. As shown in the above figure, C-PAC schedulers receive preprocessing instructions from the web backend API and schedule the preprocess of C-PAC containers.
 
