@@ -25,6 +25,8 @@ The last step is to configure the IndexedDB storage quota. In chrome/edge, use F
 
 ![Set browser storage quota for IndexedDB. ](https://github.com/YiranCdr/utdiss2-05/blob/main/imgs/storage.jpg)
 
+Another suggestion is to keep your computer awake during C-PAC is running. 
+
 # AWS C-PAC cluster configuration
 As mentioned before, C-PAC tasks are running in clusters. We have 1 available AWS server that is running C-PAC. 
 ## AWS C-PAC cluster connection
